@@ -1,0 +1,38 @@
+# Node / Frontend
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# .NET / Backend
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Configuración sensible
+backend/HelpDeskAPI/appsettings.json
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
